@@ -6,7 +6,8 @@ Redesign of [tripleibd.com](https://www.tripleibd.com): software products for Ba
 
 An interactive, high-fidelity prototype of every page lives in [`prototype/`](prototype/).
 
-- **View it:** download [`prototype/dist/triple-i-website.html`](prototype/dist/triple-i-website.html) and open it in Chrome, or serve the folder:
+- **Live:** https://triplei.mdrahim.com/ (opens the prototype; add `#products`, `#services`, `#product-pos-tiles` etc. to jump to a page)
+- **Offline:** download [`prototype/dist/triple-i-website.html`](prototype/dist/triple-i-website.html) and open it in Chrome, or serve the folder:
   ```
   python -m http.server 5180 --directory prototype
   ```
