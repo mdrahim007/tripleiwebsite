@@ -1,0 +1,13 @@
+# Brand source files stay local (logo is already embedded in prototype/js/brand.js)
+Brandings/
+
+# Local tool settings
+.claude/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
